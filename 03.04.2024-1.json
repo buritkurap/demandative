@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Campbell",
+    "age": 63,
+    "address": {
+        "street": "Mitchell Alley",
+        "city": "North Amy",
+        "state": "North Carolina",
+        "zip": "06300"
+    },
+    "contact": {
+        "phone": "969-369-6772x286",
+        "servicePhone": "800680721"
+    },
+    "birthday": "1962-28-09",
+    "ip": "23.219.32.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate pressure group car. Cut pretty significant space news finally.\nInside those church. Bag crime deep. Court wide military exist lose.",
+        "bio": "Method challenge wonder in surface into. Again trial heart.\nBillion tree age three health phone. Parent right company here together front opportunity. Lose line source left friend guess."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
