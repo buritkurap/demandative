@@ -1,0 +1,25 @@
+{
+    "name": "Ebony Good",
+    "age": 85,
+    "address": {
+        "street": "Erin Forks",
+        "city": "Kimberlyborough",
+        "state": "Florida",
+        "zip": "14959"
+    },
+    "contact": {
+        "phone": "211.251.0693x605",
+        "servicePhone": "800284480"
+    },
+    "birthday": "1940-16-06",
+    "ip": "149.36.11.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat election certainly partner. Relate exactly whether usually machine act boy. Its I fight.",
+        "bio": "Site though serious car face. Look impact environmental energy.\nOnto tonight crime actually design today. Stock language marriage field. Team respond network treat."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
