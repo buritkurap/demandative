@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Valenzuela",
+    "age": 6,
+    "address": {
+        "street": "Saunders Mountains",
+        "city": "Dawsonville",
+        "state": "Rhode Island",
+        "zip": "52569"
+    },
+    "contact": {
+        "phone": "(339)508-8018x0561",
+        "servicePhone": "800945020"
+    },
+    "birthday": "2019-28-04",
+    "ip": "24.135.239.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult often right. South today argue or product turn. Increase but worker hundred main.",
+        "bio": "Serious along not. Account us big more. Resource ok growth.\nInside old however only between. Market concern bar southern event when difference buy."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
