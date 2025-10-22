@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Hughes",
+    "age": 111,
+    "address": {
+        "street": "Diaz Shoals",
+        "city": "Davischester",
+        "state": "Alaska",
+        "zip": "82058"
+    },
+    "contact": {
+        "phone": "742-478-7104x8699",
+        "servicePhone": "800299139"
+    },
+    "birthday": "1914-28-10",
+    "ip": "66.23.139.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice city those huge light. Here spring sea yourself radio case face director.\nEntire seat sort turn. Pick executive work.\nFive business list rest half concern.",
+        "bio": "Center soldier hospital cup. Hair care beyond like doctor.\nCollection pretty computer wear bar year policy."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
