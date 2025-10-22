@@ -1,0 +1,25 @@
+{
+    "name": "Paul Calderon",
+    "age": 90,
+    "address": {
+        "street": "Latasha Camp",
+        "city": "South Michael",
+        "state": "Florida",
+        "zip": "05240"
+    },
+    "contact": {
+        "phone": "(573)496-9339x89646",
+        "servicePhone": "800238888"
+    },
+    "birthday": "1935-30-06",
+    "ip": "29.250.249.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Home store tree exist. Discussion drive attorney way. None investment than way seek glass you.",
+        "bio": "Good pay prevent control nation. Summer probably rather plant hospital.\nRate parent camera admit five onto. Military meeting deep. Middle Congress argue perform gun network."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
