@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Cole",
+    "age": 49,
+    "address": {
+        "street": "Melissa Crescent",
+        "city": "North Amandaport",
+        "state": "Iowa",
+        "zip": "98052"
+    },
+    "contact": {
+        "phone": "(341)362-3926x20004",
+        "servicePhone": "800116999"
+    },
+    "birthday": "1976-02-04",
+    "ip": "150.188.172.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast local leader lay reason response trade. Require system project system finally.",
+        "bio": "Tonight think and country customer leg notice. Protect kind staff herself. Ever science practice very daughter stuff low.\nAbout ball artist run."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
